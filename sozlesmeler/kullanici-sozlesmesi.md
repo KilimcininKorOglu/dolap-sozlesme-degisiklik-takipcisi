@@ -21,7 +21,7 @@ Aksi Sözleşme kapsamında belirtilmedikçe, Sözleşme kapsamında aşağıda 
 | Dahili İletişim Sistemi                                 | :                                                                                                                                                                                                                                                                            | DSM’nin aracılık hizmeti sunduğu Satıcı ile Platform’daki her türlü iletişimini kolay ve ücretsiz sağlamak üzere oluşturduğu ve Platform üzerinden erişilen sistem                                                                                                                                                                                                         |
 | Desi                                                    | Kargo gönderimlerinde hacimsel ağırlık. Gönderi paketinin desisini hesaplamak için en, boy, yükseklik birbiri ile çarpılır ve 3000'e bölünür; fiyatlandırma, hacimsel ağırlık ve paket ağırlığından sayısal olarak hangisi büyük ise; büyük olan ölçüm baz alınarak yapılır. |                                                                                                                                                                                                                                                                                                                                                                            |
 | Dolap Bilgi Güvenliği Gereklilikleri                    | :                                                                                                                                                                                                                                                                            | Ek 4’te yer alan Dolap Üçüncü Taraf Bilgi Güvenliği Gereklilikleri Sözleşmesi                                                                                                                                                                                                                                                                                              |
-| Elektronik Ticaret Pazar Yeri (“Platform” veya “Dolap”) | :                                                                                                                                                                                                                                                                            | SMK ve FSEK uyarınca her türlü fikri ve sınai mülkiyet hakları ve mülkiyeti DSM’ye ait olan ve Aracılık Hizmetleri’nin sunulmakta olduğu [www.dolap.com](https://www.google.com/url?q=http://www.dolap.com&sa=D&source=editors&ust=1792489906715558&usg=AOvVaw3bLg7CJj5Ej0vhHfG8VQkr) ve bağlantılı tüm diğer alan adlarında mevcut olan internet sitesi ve mobil uygulama |
+| Elektronik Ticaret Pazar Yeri (“Platform” veya “Dolap”) | :                                                                                                                                                                                                                                                                            | SMK ve FSEK uyarınca her türlü fikri ve sınai mülkiyet hakları ve mülkiyeti DSM’ye ait olan ve Aracılık Hizmetleri’nin sunulmakta olduğu [www.dolap.com](https://www.google.com/url?q=http://www.dolap.com&sa=D&source=editors&ust=1794990475986473&usg=AOvVaw2fBMx9nfalth2NJqOAGKcO) ve bağlantılı tüm diğer alan adlarında mevcut olan internet sitesi ve mobil uygulama |
 | ETK                                                     | :                                                                                                                                                                                                                                                                            | 6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun                                                                                                                                                                                                                                                                                                               |
 | FSEK                                                    | :                                                                                                                                                                                                                                                                            | 5846 sayılı Fikir ve Sanat Eserleri Kanunu                                                                                                                                                                                                                                                                                                                                 |
 | Kargo Fiyatları Tablosu                                 | :                                                                                                                                                                                                                                                                            | Ek 2’de yer alan Kargo Fiyatları Tablosu                                                                                                                                                                                                                                                                                                                                   |
@@ -813,7 +813,28 @@ Satılırsa Öde Rozeti, Satıcıların ürünlerini öne çıkarabilmesi için 
 
 18\. ROKET HAKKI
 
-Dolap tarafından satıcı hesaplarına tanımlanan Roket haklarının kullanım süresi, her bir Roketin hesaba tanımlandığı tarih esas alınarak ayrı ayrı hesaplanır. Hesaba tanımlandığı tarihten itibaren 30 (otuz) gün içinde kullanılmayan Roketler, bu sürenin sona erdiği gün Dolap tarafından otomatik olarak geri alınır.
+Dolap tarafından tanımlanan Roket haklarının kullanım süresi, yüklendiği tarih esas alınarak aşağıdaki tabloda belirtilen Standart Paketler için 30 gün, Özel Paketler için 7 gün olarak hesaplanır ve bu süre içinde kullanılmayan Roketler otomatik olarak geri alınır.Öne çıkarma işlemi için gereken Roket miktarı ürünün işlem anındaki satış fiyatına göre belirlenirken; öne çıkarılan bir ürünün fiyatı en fazla %30 oranında artırılabilir, bu sınır aşıldığında ise öne çıkarma işlemi otomatik olarak sonlandırılır ve yeni fiyat üzerinden tekrar işlem yapılması gerekir. Roket özelliğinden yararlanabilmek için yeterli bakiyeye sahip olunması gerekmekte olup, güncel paket içerikleri ve ücret detaylarına ilgili satın alma ekranı ile aşağıdaki tablolardan ulaşılabilir.
+
+| Standart Paketler |                     |            |
+| ----------------- | ------------------- | ---------- |
+| Satıcı Kitlesi    | Roket Paketi (adet) | Fiyat (TL) |
+| Tüm satıcılar     | 10,000              | 273.99     |
+| Tüm satıcılar     | 5,000               | 180.19     |
+| Tüm satıcılar     | 2,000               | 94.89      |
+| Tüm satıcılar     | 1,000               | 62.39      |
+| Tüm satıcılar     | 500                 | 33.59      |
+| Tüm satıcılar     | 100                 | 6.99       |
+| Tüm satıcılar     | 55                  | 3.89       |
+
+  
+| Özel Paketler                                             |                     |            |
+| --------------------------------------------------------- | ------------------- | ---------- |
+| Satıcı Kitlesi                                            | Roket Paketi (adet) | Fiyat (TL) |
+| İlk kez roket satın alımı yapacak satıcılar               | 15,000              | 49.99      |
+| En son 30-59 gün arası roket satın alımı yapan satıcılar  | 15,000              | 89.99      |
+| En son 60-89 gün arası roket satın alımı yapan satıcılar  | 15,000              | 49.99      |
+| En son 90-179 gün arası roket satın alımı yapan satıcılar | 15,000              | 39.99      |
+| En son 180 gün+ roket satın alımı yapan satıcılar         | 15,000              | 39.99      |
 
 19\. SATICI KAYNAKLI İPTAL EŞIKLERI VE KISITLAMALAR
 
@@ -825,148 +846,153 @@ Kurumsal/Ticari ve Bireysel satıcıların gerçekleştirdiği işlemler netices
 
 İptal oranlarının hesaplanma usulü, eşik değerleri ve yaptırım süreleri Platform tarafından belirlenerek güncellenebilecektir ve ilgili satıcı tiplerine göre farklılık gösterebilecektir.
 
+20.OTOMATİK SİPARİŞ İPTALİ
+
+Satıcılar, aldıkları siparişleri 15 gün içinde kargoya teslim etmediği ve bu süre zarfında sipariş taraflarca iptal edilmediği takdirde, sipariş 15\. günün sonunda Dolap tarafından otomatik olarak iptal edilir. Hareketsizlik nedeniyle gerçekleşen bu iptaller "satıcı kaynaklı iptal" olarak değerlendirilir ve ilgili yaptırımların uygulanmasına sebep olur.
+
 Ek-2 Kargo Fiyatları Tablosu:
 
-Aşağıdaki tabloda yer alan fiyatlar Taşıyıcı Listesi’nde yer alan tüm Taşıyıcılar için geçerli baz kargo fiyatlarıdır. “Satıcı Öder” tercihinin yapılması halinde Satıcı, “Alıcı Öder” tercihinin yapılması halinde ise Alıcı tarafından ödenecek tutardır. 250-400 TL aralığında kargo ücretleri alıcı ve satıcı tarafından paylaşımlı olarak ödenecektir.
+Aşağıdaki tabloda yer alan fiyatlar Taşıyıcı Listesi’nde yer alan tüm Taşıyıcılar için geçerli baz kargo fiyatlarıdır.
 
-< 250 TL altı kargolarda
+250TL altındaki siparişlerde kargo ücreti Alıcı tarafından ödenir.
 
-| Paket Boyutu            | Desi Aralığı | Baz Kargo Fiyat |
-| ----------------------- | ------------ | --------------- |
-| Küçük Paket             | 0-1,99       | 39,99TL         |
-| Orta Paket              | 2-5,99       | 135,99TL        |
-| Büyük Paket             | 6-99,99      | 199,99TL        |
-| Fiyatlara KDV dahildir. |              |                 |
+250-400 TL aralığında kargo ücreti Alıcı ve Satıcı tarafından Paylaşımlı olarak ödenir
 
-250-400 TL aralığındaki kargolar alıcı ve satıcı arasında paylaşımlı ödenir.
+400 TL üzeri siparişlerde kargo ücreti Satıcı tarafından ödenir.
 
-| Paket Boyutu            | Desi Aralığı | Alıcı   | Satıcı   |
-| ----------------------- | ------------ | ------- | -------- |
-| Küçük Paket             | 0-1,99       | 29,99TL | 29,99TL  |
-| Orta Paket              | 2-5,99       | 29,99TL | 105,99TL |
-| Büyük Paket             | 6-99,99      | 29,99TL | 169,99TL |
-| Fiyatlara KDV dahildir. |              |         |          |
+| < 250 TL altı kargolarda |              |                 |
+| ------------------------ | ------------ | --------------- |
+| Paket Boyutu             | Desi Aralığı | Baz Kargo Fiyat |
+| Küçük Paket              | 0-1,99       | 39,99TL         |
+| Orta Paket               | 2-5,99       | 135,99TL        |
+| Büyük Paket              | 6-99,99      | 199,99TL        |
+| Fiyatlara KDV dahildir.  |              |                 |
 
-\> 400 TL üstü kargolarda
+| 250-400 TL aralığındaki kargolar alıcı ve satıcı arasında paylaşımlı ödenir |              |         |          |
+| --------------------------------------------------------------------------- | ------------ | ------- | -------- |
+| Paket Boyutu                                                                | Desi Aralığı | Alıcı   | Satıcı   |
+| Küçük Paket                                                                 | 0-1,99       | 29,99TL | 29,99TL  |
+| Orta Paket                                                                  | 2-5,99       | 29,99TL | 105,99TL |
+| Büyük Paket                                                                 | 6-99,99      | 29,99TL | 169,99TL |
+| Fiyatlara KDV dahildir.                                                     |              |         |          |
 
-| Paket Boyutu            | Desi Aralığı | Baz Kargo Fiyat |
-| ----------------------- | ------------ | --------------- |
-| Küçük Paket             | 0-1,99       | 50,99TL         |
-| Orta Paket              | 2-5,99       | 135,99TL        |
-| Büyük Paket             | 6-99,99      | 199,99TL        |
-| Fiyatlara KDV dahildir. |              |                 |
+| \> 400 TL üstü kargolarda |              |                 |
+| ------------------------- | ------------ | --------------- |
+| Paket Boyutu              | Desi Aralığı | Baz Kargo Fiyat |
+| Küçük Paket               | 0-1,99       | 50,99TL         |
+| Orta Paket                | 2-5,99       | 135,99TL        |
+| Büyük Paket               | 6-99,99      | 199,99TL        |
+| Fiyatlara KDV dahildir.   |              |                 |
 
-Satıcı’nın “Satıcı Öder” tercihinin yapıp yapmadığına bakılmaksızın, Satıcı, Küçük Paket ve Orta Paket için Taşıyıcı Listesi’nden seçeceği Taşıyıcı’ya göre belirlenecek aşağıdaki ek kargo fiyatlarını ödemekle yükümlüdür:
+Satıcı, Küçük Paket ve Orta Paket için Taşıyıcı Listesi’nden seçeceği Taşıyıcı’ya göre belirlenecek aşağıdaki ek kargo fiyatlarını ödemekle yükümlüdür:
 
-| Desi                    | Paket Boyutu | DHL eCommerce | SURAT   | ARAS    | PTT    | TEX - Evden | TEX- Esnaf Şube | Yurtiçi |
-| ----------------------- | ------------ | ------------- | ------- | ------- | ------ | ----------- | --------------- | ------- |
-| 0-1,99                  | Küçük        | 50,00TL       | 13,00TL | 13,00TL | 0,00TL | 25,00TL     | 0,00TL          | 67,00TL |
-| 2-5,99                  | Orta         | 61,00TL       | 14,00TL | 14,00TL | 0,00TL | 25,00TL     | 0,00TL          | 68,00TL |
-| Fiyatlara KDV dahildir. |              |               |         |         |        |             |                 |         |
+| Desi                    | Paket Boyutu | DHL eCommerce | SURAT  | ARAS    | PTT    | TEX - Evden | TEX- Esnaf Şube | Yurtiçi |
+| ----------------------- | ------------ | ------------- | ------ | ------- | ------ | ----------- | --------------- | ------- |
+| 0-1,99                  | Küçük        | 50,00TL       | 0,00TL | 13,00TL | 0,00TL | 25,00TL     | 0,00TL          | 67,00TL |
+| 2-5,99                  | Orta         | 61,00TL       | 0,00TL | 14,00TL | 0,00TL | 25,00TL     | 0,00TL          | 68,00TL |
+| Fiyatlara KDV dahildir. |              |               |        |         |        |             |                 |         |
 
-Satıcı’nın “Satıcı Öder” tercihinin yapıp yapmadığına bakılmaksızın, Satıcı, Büyük Paket için Taşıyıcı Listesi’nden seçeceği Taşıyıcı’ya göre belirlenecek aşağıdaki desi bazlı kargo fiyatlarından yukarıda yer alan baz kargo fiyatı düşülürek hesaplanacak ek kargo fiyatlarını ödemekle yükümlüdür:
+Satıcı, Büyük Paket için Taşıyıcı Listesi’nden seçeceği Taşıyıcı’ya göre belirlenecek aşağıdaki desi bazlı kargo fiyatlarından yukarıda yer alan baz kargo fiyatı düşülürek hesaplanacak ek kargo fiyatlarını ödemekle yükümlüdür:
 
-| Desi   | DHL eCommerce | SURAT    | ARAS     | PTT      | TEX - Evden | TEX- Esnaf Şube | Yurtiçi  |
-| ------ | ------------- | -------- | -------- | -------- | ----------- | --------------- | -------- |
-| 6-7    | 186,11        | 132,64   | 115,30   | 105,00   | 125,76      | 101,40          | 181,12   |
-| 7-8    | 196,67        | 141,70   | 122,28   | 110,35   | 132,47      | 108,11          | 204,84   |
-| 8-9    | 207,23        | 150,61   | 136,11   | 123,97   | 145,78      | 121,42          | 212,70   |
-| 9-10   | 220,43        | 159,68   | 149,99   | 137,63   | 159,14      | 134,78          | 225,90   |
-| 10-11  | 229,67        | 168,60   | 167,83   | 158,11   | 176,58      | 152,22          | 235,87   |
-| 11-12  | 240,23        | 174,18   | 173,41   | 166,50   | 182,44      | 158,08          | 251,16   |
-| 12-13  | 253,43        | 181,58   | 181,59   | 175,49   | 189,55      | 165,19          | 266,95   |
-| 13-14  | 266,63        | 188,83   | 190,36   | 184,51   | 198,00      | 173,64          | 275,36   |
-| 14-15  | 279,83        | 196,08   | 199,09   | 193,50   | 206,41      | 182,05          | 296,94   |
-| 15-16  | 281,15        | 203,34   | 207,80   | 202,48   | 214,80      | 190,44          | 312,78   |
-| 16-17  | 319,43        | 214,67   | 216,53   | 211,46   | 223,20      | 198,84          | 321,73   |
-| 17-18  | 336,59        | 226,00   | 225,26   | 220,45   | 232,31      | 207,95          | 339,60   |
-| 18-19  | 359,03        | 237,48   | 235,78   | 229,44   | 243,36      | 219,00          | 356,45   |
-| 19-20  | 378,83        | 248,81   | 247,02   | 238,46   | 253,93      | 229,57          | 363,85   |
-| 20-21  | 399,95        | 258,02   | 258,22   | 247,45   | 263,14      | 238,78          | 371,70   |
-| 21-22  | 432,95        | 269,71   | 269,77   | 256,44   | 274,39      | 250,03          | 392,77   |
-| 22-23  | 454,07        | 280,06   | 279,83   | 265,44   | 284,12      | 259,76          | 404,90   |
-| 23-24  | 489,71        | 290,40   | 288,98   | 274,43   | 292,94      | 268,58          | 420,18   |
-| 24-25  | 522,71        | 300,72   | 298,10   | 283,40   | 301,72      | 277,36          | 428,59   |
-| 25-26  | 553,07        | 311,06   | 307,25   | 292,42   | 310,52      | 286,16          | 457,50   |
-| 26-27  | 588,71        | 338,78   | 316,40   | 301,40   | 319,33      | 294,97          | 500,17   |
-| 27-28  | 621,71        | 349,43   | 325,53   | 310,40   | 328,13      | 303,77          | 523,84   |
-| 28-29  | 654,71        | 359,92   | 334,66   | 319,39   | 336,91      | 312,55          | 547,57   |
-| 29-30  | 687,71        | 370,40   | 343,80   | 328,38   | 345,71      | 321,35          | 566,53   |
-| 30-31  | 720,71        | 380,89   | 343,80   | 336,64   | 348,43      | 324,07          | 572,33   |
-| 31-32  | 765,58        | 455,66   | 354,95   | 712,28   | 453,40      | 429,04          | 588,77   |
-| 32-33  | 810,44        | 469,00   | 366,10   | 729,71   | 466,22      | 441,86          | 605,20   |
-| 33-34  | 855,31        | 482,34   | 377,25   | 747,11   | 479,08      | 454,72          | 621,62   |
-| 34-35  | 900,18        | 495,52   | 388,41   | 764,53   | 491,76      | 467,40          | 638,06   |
-| 35-36  | 945,05        | 508,86   | 399,56   | 781,94   | 504,60      | 480,24          | 654,49   |
-| 36-37  | 989,92        | 522,05   | 410,71   | 799,37   | 517,30      | 492,94          | 670,93   |
-| 37-38  | 1.034,78      | 535,22   | 421,86   | 816,78   | 529,98      | 505,62          | 687,36   |
-| 38-39  | 1.079,65      | 548,57   | 433,01   | 834,19   | 542,82      | 518,46          | 703,80   |
-| 39-40  | 1.124,52      | 561,76   | 444,17   | 851,60   | 555,52      | 531,16          | 720,23   |
-| 40-41  | 1.169,39      | 575,09   | 455,32   | 869,03   | 568,36      | 544,00          | 736,67   |
-| 41-42  | 1.214,26      | 588,28   | 466,47   | 886,44   | 581,05      | 556,69          | 753,10   |
-| 42-43  | 1.259,12      | 601,61   | 477,62   | 903,86   | 593,88      | 569,52          | 769,52   |
-| 43-44  | 1.303,99      | 614,80   | 488,77   | 921,26   | 606,58      | 582,22          | 785,96   |
-| 44-45  | 1.348,86      | 628,13   | 499,93   | 938,69   | 619,42      | 595,06          | 802,39   |
-| 45-46  | 1.393,73      | 641,32   | 511,08   | 956,10   | 632,11      | 607,75          | 818,83   |
-| 46-47  | 1.438,60      | 654,66   | 522,23   | 973,52   | 644,95      | 620,59          | 835,26   |
-| 47-48  | 1.483,46      | 667,84   | 533,38   | 990,92   | 657,64      | 633,28          | 851,70   |
-| 48-49  | 1.528,33      | 681,17   | 544,53   | 1.008,35 | 670,48      | 646,12          | 868,13   |
-| 49-50  | 1.573,20      | 694,37   | 555,69   | 1.025,76 | 683,17      | 658,81          | 884,56   |
-| 50-51  | 1.618,07      | 707,70   | 566,84   | 1.043,18 | 696,01      | 671,65          | 901,00   |
-| 51-52  | 1.662,94      | 720,88   | 577,99   | 1.060,60 | 708,70      | 684,34          | 917,42   |
-| 52-53  | 1.707,80      | 734,22   | 589,14   | 1.078,01 | 721,54      | 697,18          | 933,86   |
-| 53-54  | 1.752,67      | 747,41   | 600,30   | 1.095,42 | 734,23      | 709,87          | 950,29   |
-| 54-55  | 1.797,54      | 760,74   | 611,45   | 1.112,84 | 747,07      | 722,71          | 966,73   |
-| 55-56  | 1.842,41      | 773,93   | 622,60   | 1.130,26 | 759,77      | 735,41          | 983,16   |
-| 56-57  | 1.887,28      | 787,26   | 633,75   | 1.147,68 | 772,60      | 748,24          | 999,60   |
-| 57-58  | 1.932,14      | 800,45   | 644,90   | 1.165,08 | 785,29      | 760,93          | 1.016,03 |
-| 58-59  | 1.977,01      | 813,78   | 656,06   | 1.182,50 | 798,12      | 773,76          | 1.032,46 |
-| 59-60  | 2.021,88      | 826,97   | 667,21   | 1.199,92 | 810,82      | 786,46          | 1.048,90 |
-| 60-61  | 2.066,75      | 840,31   | 678,36   | 1.217,34 | 823,67      | 799,31          | 1.065,32 |
-| 61-62  | 2.111,62      | 853,49   | 689,51   | 1.234,74 | 836,35      | 811,99          | 1.081,76 |
-| 62-63  | 2.156,48      | 866,83   | 700,66   | 1.252,16 | 849,19      | 824,83          | 1.098,19 |
-| 63-64  | 2.201,35      | 880,02   | 711,82   | 1.269,58 | 861,89      | 837,53          | 1.114,63 |
-| 64-65  | 2.246,22      | 893,34   | 722,97   | 1.287,00 | 874,72      | 850,36          | 1.131,06 |
-| 65-66  | 2.291,09      | 906,54   | 734,12   | 1.304,41 | 887,42      | 863,06          | 1.147,50 |
-| 66-67  | 2.335,96      | 919,87   | 745,27   | 1.321,82 | 900,25      | 875,89          | 1.163,93 |
-| 67-68  | 2.380,82      | 933,05   | 756,42   | 1.339,24 | 912,94      | 888,58          | 1.180,36 |
-| 68-69  | 2.425,69      | 946,39   | 767,58   | 1.356,66 | 925,78      | 901,42          | 1.196,80 |
-| 69-70  | 2.470,56      | 959,58   | 778,73   | 1.374,07 | 938,47      | 914,11          | 1.213,22 |
-| 70-71  | 2.515,43      | 972,92   | 789,88   | 1.391,50 | 951,32      | 926,96          | 1.229,66 |
-| 71-72  | 2.560,30      | 986,10   | 801,03   | 1.408,90 | 964,01      | 939,65          | 1.246,09 |
-| 72-73  | 2.605,16      | 999,43   | 812,18   | 1.426,32 | 976,84      | 952,48          | 1.262,53 |
-| 73-74  | 2.650,03      | 1.012,63 | 823,34   | 1.443,73 | 989,54      | 965,18          | 1.278,96 |
-| 74-75  | 2.694,90      | 1.025,95 | 834,49   | 1.461,16 | 1.002,37    | 978,01          | 1.295,40 |
-| 75-76  | 2.739,77      | 1.039,14 | 845,64   | 1.478,56 | 1.015,07    | 990,71          | 1.311,83 |
-| 76-77  | 2.784,64      | 1.052,48 | 856,79   | 1.495,98 | 1.027,91    | 1.003,55        | 1.328,26 |
-| 77-78  | 2.829,50      | 1.065,66 | 867,94   | 1.513,39 | 1.040,59    | 1.016,23        | 1.344,70 |
-| 78-79  | 2.874,37      | 1.079,00 | 879,10   | 1.530,82 | 1.053,43    | 1.029,07        | 1.361,12 |
-| 79-80  | 2.919,24      | 1.092,19 | 890,25   | 1.548,23 | 1.066,13    | 1.041,77        | 1.377,56 |
-| 80-81  | 2.964,11      | 1.105,52 | 901,40   | 1.565,64 | 1.078,97    | 1.054,61        | 1.393,99 |
-| 81-82  | 3.008,98      | 1.118,70 | 912,55   | 1.583,05 | 1.091,65    | 1.067,29        | 1.410,43 |
-| 82-83  | 3.053,84      | 1.131,90 | 923,70   | 1.600,48 | 1.104,36    | 1.080,00        | 1.426,86 |
-| 83-84  | 3.098,71      | 1.145,23 | 934,86   | 1.617,89 | 1.117,19    | 1.092,83        | 1.443,30 |
-| 84-85  | 3.143,58      | 1.158,56 | 946,01   | 1.635,31 | 1.130,03    | 1.105,67        | 1.459,73 |
-| 85-86  | 3.188,45      | 1.171,75 | 957,16   | 1.652,71 | 1.142,72    | 1.118,36        | 1.476,16 |
-| 86-87  | 3.233,32      | 1.185,10 | 968,31   | 1.670,14 | 1.155,56    | 1.131,20        | 1.492,60 |
-| 87-88  | 3.278,18      | 1.198,27 | 979,46   | 1.687,55 | 1.168,25    | 1.143,89        | 1.509,02 |
-| 88-89  | 3.323,05      | 1.211,60 | 990,62   | 1.704,97 | 1.181,08    | 1.156,72        | 1.525,46 |
-| 89-90  | 3.367,92      | 1.224,79 | 1.001,77 | 1.722,37 | 1.193,77    | 1.169,41        | 1.541,89 |
-| 90-91  | 3.412,79      | 1.238,14 | 1.012,92 | 1.739,80 | 1.206,62    | 1.182,26        | 1.558,33 |
-| 91-92  | 3.457,66      | 1.251,31 | 1.024,07 | 1.757,21 | 1.219,31    | 1.194,95        | 1.574,76 |
-| 92-93  | 3.502,52      | 1.264,50 | 1.035,23 | 1.774,63 | 1.232,00    | 1.207,64        | 1.591,20 |
-| 93-94  | 3.547,39      | 1.277,84 | 1.046,38 | 1.792,04 | 1.244,84    | 1.220,48        | 1.607,63 |
-| 94-95  | 3.592,26      | 1.291,16 | 1.057,53 | 1.809,46 | 1.257,67    | 1.233,31        | 1.624,06 |
-| 95-96  | 3.637,13      | 1.304,36 | 1.068,68 | 1.826,87 | 1.270,38    | 1.246,02        | 1.640,50 |
-| 96-97  | 3.682,00      | 1.317,55 | 1.079,83 | 1.844,29 | 1.283,06    | 1.258,70        | 1.656,92 |
-| 97-98  | 3.726,86      | 1.330,87 | 1.090,99 | 1.861,70 | 1.295,89    | 1.271,53        | 1.673,36 |
-| 98-99  | 3.771,73      | 1.344,07 | 1.102,14 | 1.879,13 | 1.308,60    | 1.284,24        | 1.689,79 |
-| 99-100 | 3.816,60      | 1.357,40 | 1.113,29 | 1.896,53 | 1.321,43    | 1.297,07        | 1.706,23 |
-| 100+   | 3.861,47      | 1.370,75 | 1.124,44 | 1.913,95 | 1.334,28    | 1.309,92        | 1.722,66 |
+| Desi   | DHL eCommerce | SURAT   | ARAS     | PTT      | TEX - Evden | TEX- Esnaf Şube | Yurtiçi  |
+| ------ | ------------- | ------- | -------- | -------- | ----------- | --------------- | -------- |
+| 6-7    | 186,11        | 126,49  | 115,30   | 105,00   | 125,76      | 101,40          | 181,12   |
+| 7-8    | 196,67        | 135,56  | 122,28   | 110,35   | 132,47      | 108,11          | 204,84   |
+| 8-9    | 207,23        | 144,47  | 136,11   | 123,97   | 145,78      | 121,42          | 212,70   |
+| 9-10   | 220,43        | 153,54  | 149,99   | 137,63   | 159,14      | 134,78          | 225,90   |
+| 10-11  | 229,67        | 162,45  | 167,83   | 158,11   | 176,58      | 152,22          | 235,87   |
+| 11-12  | 240,23        | 168,04  | 173,41   | 166,50   | 182,44      | 158,08          | 251,16   |
+| 12-13  | 253,43        | 175,45  | 181,59   | 175,49   | 189,55      | 165,19          | 266,95   |
+| 13-14  | 266,63        | 182,69  | 190,36   | 184,51   | 198,00      | 173,64          | 275,36   |
+| 14-15  | 279,83        | 189,94  | 199,09   | 193,50   | 206,41      | 182,05          | 296,94   |
+| 15-16  | 281,15        | 197,20  | 207,80   | 202,48   | 214,80      | 190,44          | 312,78   |
+| 16-17  | 319,43        | 208,52  | 216,53   | 211,46   | 223,20      | 198,84          | 321,73   |
+| 17-18  | 336,59        | 219,86  | 225,26   | 220,45   | 232,31      | 207,95          | 339,60   |
+| 18-19  | 359,03        | 231,34  | 235,78   | 229,44   | 243,36      | 219,00          | 356,45   |
+| 19-20  | 378,83        | 242,67  | 247,02   | 238,46   | 253,93      | 229,57          | 363,85   |
+| 20-21  | 399,95        | 251,88  | 258,22   | 247,45   | 263,14      | 238,78          | 371,70   |
+| 21-22  | 432,95        | 263,57  | 269,77   | 256,44   | 274,39      | 250,03          | 392,77   |
+| 22-23  | 454,07        | 273,91  | 279,83   | 265,44   | 284,12      | 259,76          | 404,90   |
+| 23-24  | 489,71        | 284,25  | 288,98   | 274,43   | 292,94      | 268,58          | 420,18   |
+| 24-25  | 522,71        | 294,58  | 298,10   | 283,40   | 301,72      | 277,36          | 428,59   |
+| 25-26  | 553,07        | 304,93  | 307,25   | 292,42   | 310,52      | 286,16          | 457,50   |
+| 26-27  | 588,71        | 332,65  | 316,40   | 301,40   | 319,33      | 294,97          | 500,17   |
+| 27-28  | 621,71        | 343,28  | 325,53   | 310,40   | 328,13      | 303,77          | 523,84   |
+| 28-29  | 654,71        | 353,77  | 334,66   | 319,39   | 336,91      | 312,55          | 547,57   |
+| 29-30  | 687,71        | 364,26  | 343,80   | 328,38   | 345,71      | 321,35          | 566,53   |
+| 30-31  | 720,71        | 374,75  | 343,80   | 336,64   | 348,43      | 324,07          | 572,33   |
+| 31-32  | 765,58        | 449,52  | 354,95   | 712,28   | 453,40      | 429,04          | 588,77   |
+| 32-33  | 810,44        | 462,86  | 366,10   | 729,71   | 466,22      | 441,86          | 605,20   |
+| 33-34  | 855,31        | 476,20  | 377,25   | 747,11   | 479,08      | 454,72          | 621,62   |
+| 34-35  | 900,18        | 489,38  | 388,41   | 764,53   | 491,76      | 467,40          | 638,06   |
+| 35-36  | 945,05        | 502,71  | 399,56   | 781,94   | 504,60      | 480,24          | 654,49   |
+| 36-37  | 989,92        | 515,91  | 410,71   | 799,37   | 517,30      | 492,94          | 670,93   |
+| 37-38  | 1.034,78      | 529,08  | 421,86   | 816,78   | 529,98      | 505,62          | 687,36   |
+| 38-39  | 1.079,65      | 542,42  | 433,01   | 834,19   | 542,82      | 518,46          | 703,80   |
+| 39-40  | 1.124,52      | 555,61  | 444,17   | 851,60   | 555,52      | 531,16          | 720,23   |
+| 40-41  | 1.169,39      | 568,95  | 455,32   | 869,03   | 568,36      | 544,00          | 736,67   |
+| 41-42  | 1.214,26      | 582,13  | 466,47   | 886,44   | 581,05      | 556,69          | 753,10   |
+| 42-43  | 1.259,12      | 595,47  | 477,62   | 903,86   | 593,88      | 569,52          | 769,52   |
+| 43-44  | 1.303,99      | 608,66  | 488,77   | 921,26   | 606,58      | 582,22          | 785,96   |
+| 44-45  | 1.348,86      | 621,99  | 499,93   | 938,69   | 619,42      | 595,06          | 802,39   |
+| 45-46  | 1.393,73      | 635,18  | 511,08   | 956,10   | 632,11      | 607,75          | 818,83   |
+| 46-47  | 1.438,60      | 648,51  | 522,23   | 973,52   | 644,95      | 620,59          | 835,26   |
+| 47-48  | 1.483,46      | 661,69  | 533,38   | 990,92   | 657,64      | 633,28          | 851,70   |
+| 48-49  | 1.528,33      | 675,03  | 544,53   | 1.008,35 | 670,48      | 646,12          | 868,13   |
+| 49-50  | 1.573,20      | 688,22  | 555,69   | 1.025,76 | 683,17      | 658,81          | 884,56   |
+| 50-51  | 1.618,07      | 701,56  | 566,84   | 1.043,18 | 696,01      | 671,65          | 901,00   |
+| 51-52  | 1.662,94      | 714,74  | 577,99   | 1.060,60 | 708,70      | 684,34          | 917,42   |
+| 52-53  | 1.707,80      | 728,08  | 589,14   | 1.078,01 | 721,54      | 697,18          | 933,86   |
+| 53-54  | 1.752,67      | 741,27  | 600,30   | 1.095,42 | 734,23      | 709,87          | 950,29   |
+| 54-55  | 1.797,54      | 754,59  | 611,45   | 1.112,84 | 747,07      | 722,71          | 966,73   |
+| 55-56  | 1.842,41      | 767,78  | 622,60   | 1.130,26 | 759,77      | 735,41          | 983,16   |
+| 56-57  | 1.887,28      | 781,12  | 633,75   | 1.147,68 | 772,60      | 748,24          | 999,60   |
+| 57-58  | 1.932,14      | 794,30  | 644,90   | 1.165,08 | 785,29      | 760,93          | 1.016,03 |
+| 58-59  | 1.977,01      | 807,64  | 656,06   | 1.182,50 | 798,12      | 773,76          | 1.032,46 |
+| 59-60  | 2.021,88      | 820,83  | 667,21   | 1.199,92 | 810,82      | 786,46          | 1.048,90 |
+| 60-61  | 2.066,75      | 834,17  | 678,36   | 1.217,34 | 823,67      | 799,31          | 1.065,32 |
+| 61-62  | 2.111,62      | 847,35  | 689,51   | 1.234,74 | 836,35      | 811,99          | 1.081,76 |
+| 62-63  | 2.156,48      | 860,69  | 700,66   | 1.252,16 | 849,19      | 824,83          | 1.098,19 |
+| 63-64  | 2.201,35      | 873,88  | 711,82   | 1.269,58 | 861,89      | 837,53          | 1.114,63 |
+| 64-65  | 2.246,22      | 887,20  | 722,97   | 1.287,00 | 874,72      | 850,36          | 1.131,06 |
+| 65-66  | 2.291,09      | 900,39  | 734,12   | 1.304,41 | 887,42      | 863,06          | 1.147,50 |
+| 66-67  | 2.335,96      | 913,73  | 745,27   | 1.321,82 | 900,25      | 875,89          | 1.163,93 |
+| 67-68  | 2.380,82      | 926,91  | 756,42   | 1.339,24 | 912,94      | 888,58          | 1.180,36 |
+| 68-69  | 2.425,69      | 940,25  | 767,58   | 1.356,66 | 925,78      | 901,42          | 1.196,80 |
+| 69-70  | 2.470,56      | 953,44  | 778,73   | 1.374,07 | 938,47      | 914,11          | 1.213,22 |
+| 70-71  | 2.515,43      | 966,78  | 789,88   | 1.391,50 | 951,32      | 926,96          | 1.229,66 |
+| 71-72  | 2.560,30      | 979,96  | 801,03   | 1.408,90 | 964,01      | 939,65          | 1.246,09 |
+| 72-73  | 2.605,16      | 993,29  | 812,18   | 1.426,32 | 976,84      | 952,48          | 1.262,53 |
+| 73-74  | 2.650,03      | 1006,49 | 823,34   | 1.443,73 | 989,54      | 965,18          | 1.278,96 |
+| 74-75  | 2.694,90      | 1019,81 | 834,49   | 1.461,16 | 1.002,37    | 978,01          | 1.295,40 |
+| 75-76  | 2.739,77      | 1033,00 | 845,64   | 1.478,56 | 1.015,07    | 990,71          | 1.311,83 |
+| 76-77  | 2.784,64      | 1046,34 | 856,79   | 1.495,98 | 1.027,91    | 1.003,55        | 1.328,26 |
+| 77-78  | 2.829,50      | 1059,52 | 867,94   | 1.513,39 | 1.040,59    | 1.016,23        | 1.344,70 |
+| 78-79  | 2.874,37      | 1072,86 | 879,10   | 1.530,82 | 1.053,43    | 1.029,07        | 1.361,12 |
+| 79-80  | 2.919,24      | 1086,05 | 890,25   | 1.548,23 | 1.066,13    | 1.041,77        | 1.377,56 |
+| 80-81  | 2.964,11      | 1099,39 | 901,40   | 1.565,64 | 1.078,97    | 1.054,61        | 1.393,99 |
+| 81-82  | 3.008,98      | 1112,56 | 912,55   | 1.583,05 | 1.091,65    | 1.067,29        | 1.410,43 |
+| 82-83  | 3.053,84      | 1125,76 | 923,70   | 1.600,48 | 1.104,36    | 1.080,00        | 1.426,86 |
+| 83-84  | 3.098,71      | 1139,09 | 934,86   | 1.617,89 | 1.117,19    | 1.092,83        | 1.443,30 |
+| 84-85  | 3.143,58      | 1152,42 | 946,01   | 1.635,31 | 1.130,03    | 1.105,67        | 1.459,73 |
+| 85-86  | 3.188,45      | 1165,61 | 957,16   | 1.652,71 | 1.142,72    | 1.118,36        | 1.476,16 |
+| 86-87  | 3.233,32      | 1178,95 | 968,31   | 1.670,14 | 1.155,56    | 1.131,20        | 1.492,60 |
+| 87-88  | 3.278,18      | 1192,13 | 979,46   | 1.687,55 | 1.168,25    | 1.143,89        | 1.509,02 |
+| 88-89  | 3.323,05      | 1205,47 | 990,62   | 1.704,97 | 1.181,08    | 1.156,72        | 1.525,46 |
+| 89-90  | 3.367,92      | 1218,66 | 1.001,77 | 1.722,37 | 1.193,77    | 1.169,41        | 1.541,89 |
+| 90-91  | 3.412,79      | 1232,00 | 1.012,92 | 1.739,80 | 1.206,62    | 1.182,26        | 1.558,33 |
+| 91-92  | 3.457,66      | 1245,17 | 1.024,07 | 1.757,21 | 1.219,31    | 1.194,95        | 1.574,76 |
+| 92-93  | 3.502,52      | 1258,36 | 1.035,23 | 1.774,63 | 1.232,00    | 1.207,64        | 1.591,20 |
+| 93-94  | 3.547,39      | 1271,70 | 1.046,38 | 1.792,04 | 1.244,84    | 1.220,48        | 1.607,63 |
+| 94-95  | 3.592,26      | 1285,03 | 1.057,53 | 1.809,46 | 1.257,67    | 1.233,31        | 1.624,06 |
+| 95-96  | 3.637,13      | 1298,22 | 1.068,68 | 1.826,87 | 1.270,38    | 1.246,02        | 1.640,50 |
+| 96-97  | 3.682,00      | 1311,41 | 1.079,83 | 1.844,29 | 1.283,06    | 1.258,70        | 1.656,92 |
+| 97-98  | 3.726,86      | 1324,74 | 1.090,99 | 1.861,70 | 1.295,89    | 1.271,53        | 1.673,36 |
+| 98-99  | 3.771,73      | 1337,93 | 1.102,14 | 1.879,13 | 1.308,60    | 1.284,24        | 1.689,79 |
+| 99-100 | 3.816,60      | 1351,27 | 1.113,29 | 1.896,53 | 1.321,43    | 1.297,07        | 1.706,23 |
+| 100+   | 3.861,47      | 1364,60 | 1.124,44 | 1.913,95 | 1.334,28    | 1.309,92        | 1.722,66 |
 
 Fiyatlara KDV dahildir.
-
-.
 
 EK 3: KİŞİSEL VERİLERİN KORUNMASINA YÖNELİK PROTOKOL
 
@@ -983,7 +1009,7 @@ EK 3: KİŞİSEL VERİLERİN KORUNMASINA YÖNELİK PROTOKOL
 2. DSM, Ana Sözleşme kapsamında kişisel verilerin, KVKK da dahil her türlü mevzuata uygun bir şekilde işlenmesine, güvenliğinin sağlanmasına ve korunmasına önem vermektedir. DSM, Ana sözleşmenin kurulması ve ifası sırasında elde ettiği kişisel verileri, işbu sözleşmede belirtilen hizmetlerin sunulması, siparişin oluşması ve teslimatın gerçekleşmesi, Üye’nin memnuniyetinin arttırılmasına yönelik faaliyetlerin yürütülmesi, hesaplarının güvenliğinin sağlanması, sahtecilik, dolandırıcılık, Platform’un kötüye kullanımı, Türk Ceza Kanunu anlamında suç oluşturabilecek konularda çıkan uyuşmazlıkların giderilmesi amaçları başta olmak üzere, Üye’nin kişisel verilerini işlemekte ve paylaşmaktadır.
 3. Üye, her zaman üyeliğini herhangi bir sebep göstermeksizin tek taraflı olarak sona erdirebilecektir. Üye, Üye hesabının kapatılması sürecini Platform üzerinden gerçekleştirebilecektir. Platform’da yer alan “Hesabım” sayfasında bulunan ilgili adımları takip ederek hesabını kapatmaya yönelik işlemleri başlatabilecektir. Üye, Üye hesabının kapatılmasından sonra Üye hesabını yeniden kullanamayacağını ve/veya hesaba bağlı tanımlanmış hak ve avantajların geri alamayacağını, muhtelif hesaplara aktaramayacağını anladığını kabul eder. Üye, Ana Sözleşme’nin sona ermesi/Üye hesabının kapatılması ile birlikte işleme ve saklama amacı ortadan kalkan kişisel veriler mevzuata uygun olarak silinmekte olup; Üye’nin mevzuat uyarınca saklanması zorunlu olan kişisel verileri işlenme amacı ortadan kalkana kadar DSM tarafından işlenmeye devam edecektir.
 4. Üye, gerek Platform’a kayıt sırasında gerekse Platform’u kullanırken yüklediği ve sağladığı kişisel veri, bilgi, fotoğraf, video, fikir, ifade, yorum, puan, yazışma ve sair tüm içeriklerinin KVKK ve ilgili mevzuata uygun olacağını, üçüncü kişilere ait kişisel verileri içermeyeceğini, aksi halde üçüncü kişilerden gelecek tüm taleplerden bizzat sorumlu olacağını kabul eder.
-5. Üye, kişisel verileri işleme ve paylaşma faaliyetleri hakkında [https://dolap.com/kisisel-verilerin-korunmasi](https://www.google.com/url?q=https://dolap.com/kisisel-verilerin-korunmasi&sa=D&source=editors&ust=1792489906993040&usg=AOvVaw2iaqd4ilLnMIxSg9bTmpiL) linkinde yer alan Üyelerimize Yöneli̇k Ki̇şi̇sel Veri̇leri̇n Korunmasına İlişkin Aydınlatma Metni (“Aydınlatma Metni”) vasıtasıyla detaylı bilgiyi elde edebilecektir.
+5. Üye, kişisel verileri işleme ve paylaşma faaliyetleri hakkında [https://dolap.com/kisisel-verilerin-korunmasi](https://www.google.com/url?q=https://dolap.com/kisisel-verilerin-korunmasi&sa=D&source=editors&ust=1794990476139877&usg=AOvVaw0A%5FXcjzARK0lKg3lMx-lk-) linkinde yer alan Üyelerimize Yöneli̇k Ki̇şi̇sel Veri̇leri̇n Korunmasına İlişkin Aydınlatma Metni (“Aydınlatma Metni”) vasıtasıyla detaylı bilgiyi elde edebilecektir.
 6. Üye, işlenmekte olan kişisel verilerine ilişkin ayrıntılı bilgi almak ve KVKK kapsamındaki hak ve taleplerini yöneltmek amacıyla Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ’in 5.maddesinde belirtilen zorunlu unsurları içerecek şekilde, Aydınlatma Metni’nde yer alan başvuru yöntemleriyle veya üyelik hesabında kayıtlı e-posta adresi üzerinden kvkk@dolap.com adresine e-posta göndererek DSM’ye başvuruda bulunabilir.
 1. ÖZEL DÜZENLEMELER
 
@@ -1163,203 +1189,6 @@ Trendyol Group, tüm İş Ortaklarından, İş Ortağı Davranış Kuralları’
 7\. 3\. KİŞİ HAKLARININ OLUŞTURULMAMASI
 
 İş Ortağı Davranış Kuralları, 3\. Kişilere bir hak vermez ve/veya verdiği anlamına gelmez. Hiçbir İş Ortağı’nın çalışanı, İş Ortağı Davranış Kuralları sayesinde Trendyol Group’a karşı hiçbir hak sahibi olamadığı gibi yine bu çalışanlar, bu İş Ortağı Davranış Kurallarının hükümlerini Trendyol Group’a uygulatma hakkına da sahip olamaz. Bu gibi fiillere ilişkin karar Trendyol Group nezdinde saklı olup tamamen Trendyol Group’un takdirine bağlıdır.
-
-DOLAP ÜYELİK SÖZLEŞMESİ
-
-DEĞİŞİKLİK PROTOKOLÜ
-
-GİRİŞ
-
-1.1\. İşbu Dolap Üyelik Sözleşmesi- Değişiklik Protokolü ("Protokol"), Dolap Üyelik Sözleşmesi’nin (“Sözleşme”) eki ve ayrılmaz bir parçası olarak, Sözleşme’nin hükümlerinin Protokol kapsamı ile sınırlı olarak değiştirilmesi amacıyla akdedilmiştir.
-
-1.2\. Protokol’de aksi açıkça belirtilmedikçe Sözleşme’de yer alan tanımlar/terimler, Protokol bakımından da geçerli ve yürürlükte olacaktır. 
-
-HÜKÜMLER
-
-2.1. Sözleşme’nin “ Ek-1 Platform Kuralları” başlıklı 18\. maddesi aşağıdaki şekilde değiştirilmiştir.
-
-“18\. ROKET HAKKI
-
-Dolap tarafından tanımlanan Roket haklarının kullanım süresi, yüklendiği tarih esas alınarak aşağıdaki tabloda belirtilen Standart Paketler için 30 gün, Özel Paketler için 7 gün olarak hesaplanır ve bu süre içinde kullanılmayan Roketler otomatik olarak geri alınır.Öne çıkarma işlemi için gereken Roket miktarı ürünün işlem anındaki satış fiyatına göre belirlenirken; öne çıkarılan bir ürünün fiyatı en fazla %30 oranında artırılabilir, bu sınır aşıldığında ise öne çıkarma işlemi otomatik olarak sonlandırılır ve yeni fiyat üzerinden tekrar işlem yapılması gerekir. Roket özelliğinden yararlanabilmek için yeterli bakiyeye sahip olunması gerekmekte olup, güncel paket içerikleri ve ücret detaylarına ilgili satın alma ekranı ile aşağıdaki tablolardan ulaşılabilir.
-
-| Standart Paketler |                     |            |
-| ----------------- | ------------------- | ---------- |
-| Satıcı Kitlesi    | Roket Paketi (adet) | Fiyat (TL) |
-| Tüm satıcılar     | 10,000              | 273.99     |
-| Tüm satıcılar     | 5,000               | 180.19     |
-| Tüm satıcılar     | 2,000               | 94.89      |
-| Tüm satıcılar     | 1,000               | 62.39      |
-| Tüm satıcılar     | 500                 | 33.59      |
-| Tüm satıcılar     | 100                 | 6.99       |
-| Tüm satıcılar     | 55                  | 3.89       |
-
-  
-| Özel Paketler                                             |                     |            |
-| --------------------------------------------------------- | ------------------- | ---------- |
-| Satıcı Kitlesi                                            | Roket Paketi (adet) | Fiyat (TL) |
-| İlk kez roket satın alımı yapacak satıcılar               | 15,000              | 49.99      |
-| En son 30-59 gün arası roket satın alımı yapan satıcılar  | 15,000              | 89.99      |
-| En son 60-89 gün arası roket satın alımı yapan satıcılar  | 15,000              | 49.99      |
-| En son 90-179 gün arası roket satın alımı yapan satıcılar | 15,000              | 39.99      |
-| En son 180 gün+ roket satın alımı yapan satıcılar         | 15,000              | 39.99      |
-
-2.2. Sözleşme’nin “ Ek-1 Platform Kuralları” başlıklı 20\. maddesi olarak aşağıdaki madde eklenmiştir.
-
-“20.Otomatik Sipariş İptali
-
-Satıcılar, aldıkları siparişleri 15 gün içinde kargoya teslim etmediği ve bu süre zarfında sipariş taraflarca iptal edilmediği takdirde, sipariş 15\. günün sonunda Dolap tarafından otomatik olarak iptal edilir. Hareketsizlik nedeniyle gerçekleşen bu iptaller "satıcı kaynaklı iptal" olarak değerlendirilir ve ilgili yaptırımların uygulanmasına sebep olur.”
-
-2.3. Sözleşme’nin “Ek-2 Kargo Fiyatları Tablosu” başlıklı maddesi aşağıdaki şekilde değiştirilmiştir.
-
-Ek-2 Kargo Fiyatları Tablosu:
-
-Aşağıdaki tabloda yer alan fiyatlar Taşıyıcı Listesi’nde yer alan tüm Taşıyıcılar için geçerli baz kargo fiyatlarıdır.
-
-250TL altındaki siparişlerde kargo ücreti Alıcı tarafından ödenir.
-
-250-400 TL aralığında kargo ücreti Alıcı ve Satıcı tarafından Paylaşımlı olarak ödenir
-
-400 TL üzeri siparişlerde kargo ücreti Satıcı tarafından ödenir.
-
-| < 250 TL altı kargolarda |              |                 |
-| ------------------------ | ------------ | --------------- |
-| Paket Boyutu             | Desi Aralığı | Baz Kargo Fiyat |
-| Küçük Paket              | 0-1,99       | 39,99TL         |
-| Orta Paket               | 2-5,99       | 135,99TL        |
-| Büyük Paket              | 6-99,99      | 199,99TL        |
-| Fiyatlara KDV dahildir.  |              |                 |
-
-| 250-400 TL aralığındaki kargolar alıcı ve satıcı arasında paylaşımlı ödenir |              |         |          |
-| --------------------------------------------------------------------------- | ------------ | ------- | -------- |
-| Paket Boyutu                                                                | Desi Aralığı | Alıcı   | Satıcı   |
-| Küçük Paket                                                                 | 0-1,99       | 29,99TL | 29,99TL  |
-| Orta Paket                                                                  | 2-5,99       | 29,99TL | 105,99TL |
-| Büyük Paket                                                                 | 6-99,99      | 29,99TL | 169,99TL |
-| Fiyatlara KDV dahildir.                                                     |              |         |          |
-
-| \> 400 TL üstü kargolarda |              |                 |
-| ------------------------- | ------------ | --------------- |
-| Paket Boyutu              | Desi Aralığı | Baz Kargo Fiyat |
-| Küçük Paket               | 0-1,99       | 50,99TL         |
-| Orta Paket                | 2-5,99       | 135,99TL        |
-| Büyük Paket               | 6-99,99      | 199,99TL        |
-| Fiyatlara KDV dahildir.   |              |                 |
-
-Satıcı, Küçük Paket ve Orta Paket için Taşıyıcı Listesi’nden seçeceği Taşıyıcı’ya göre belirlenecek aşağıdaki ek kargo fiyatlarını ödemekle yükümlüdür:
-
-| Desi                    | Paket Boyutu | DHL eCommerce | SURAT  | ARAS    | PTT    | TEX - Evden | TEX- Esnaf Şube | Yurtiçi |
-| ----------------------- | ------------ | ------------- | ------ | ------- | ------ | ----------- | --------------- | ------- |
-| 0-1,99                  | Küçük        | 50,00TL       | 0,00TL | 13,00TL | 0,00TL | 25,00TL     | 0,00TL          | 67,00TL |
-| 2-5,99                  | Orta         | 61,00TL       | 0,00TL | 14,00TL | 0,00TL | 25,00TL     | 0,00TL          | 68,00TL |
-| Fiyatlara KDV dahildir. |              |               |        |         |        |             |                 |         |
-
-Satıcı, Büyük Paket için Taşıyıcı Listesi’nden seçeceği Taşıyıcı’ya göre belirlenecek aşağıdaki desi bazlı kargo fiyatlarından yukarıda yer alan baz kargo fiyatı düşülürek hesaplanacak ek kargo fiyatlarını ödemekle yükümlüdür:
-
-| Desi   | DHL eCommerce | SURAT   | ARAS     | PTT      | TEX - Evden | TEX- Esnaf Şube | Yurtiçi  |
-| ------ | ------------- | ------- | -------- | -------- | ----------- | --------------- | -------- |
-| 6-7    | 186,11        | 126,49  | 115,30   | 105,00   | 125,76      | 101,40          | 181,12   |
-| 7-8    | 196,67        | 135,56  | 122,28   | 110,35   | 132,47      | 108,11          | 204,84   |
-| 8-9    | 207,23        | 144,47  | 136,11   | 123,97   | 145,78      | 121,42          | 212,70   |
-| 9-10   | 220,43        | 153,54  | 149,99   | 137,63   | 159,14      | 134,78          | 225,90   |
-| 10-11  | 229,67        | 162,45  | 167,83   | 158,11   | 176,58      | 152,22          | 235,87   |
-| 11-12  | 240,23        | 168,04  | 173,41   | 166,50   | 182,44      | 158,08          | 251,16   |
-| 12-13  | 253,43        | 175,45  | 181,59   | 175,49   | 189,55      | 165,19          | 266,95   |
-| 13-14  | 266,63        | 182,69  | 190,36   | 184,51   | 198,00      | 173,64          | 275,36   |
-| 14-15  | 279,83        | 189,94  | 199,09   | 193,50   | 206,41      | 182,05          | 296,94   |
-| 15-16  | 281,15        | 197,20  | 207,80   | 202,48   | 214,80      | 190,44          | 312,78   |
-| 16-17  | 319,43        | 208,52  | 216,53   | 211,46   | 223,20      | 198,84          | 321,73   |
-| 17-18  | 336,59        | 219,86  | 225,26   | 220,45   | 232,31      | 207,95          | 339,60   |
-| 18-19  | 359,03        | 231,34  | 235,78   | 229,44   | 243,36      | 219,00          | 356,45   |
-| 19-20  | 378,83        | 242,67  | 247,02   | 238,46   | 253,93      | 229,57          | 363,85   |
-| 20-21  | 399,95        | 251,88  | 258,22   | 247,45   | 263,14      | 238,78          | 371,70   |
-| 21-22  | 432,95        | 263,57  | 269,77   | 256,44   | 274,39      | 250,03          | 392,77   |
-| 22-23  | 454,07        | 273,91  | 279,83   | 265,44   | 284,12      | 259,76          | 404,90   |
-| 23-24  | 489,71        | 284,25  | 288,98   | 274,43   | 292,94      | 268,58          | 420,18   |
-| 24-25  | 522,71        | 294,58  | 298,10   | 283,40   | 301,72      | 277,36          | 428,59   |
-| 25-26  | 553,07        | 304,93  | 307,25   | 292,42   | 310,52      | 286,16          | 457,50   |
-| 26-27  | 588,71        | 332,65  | 316,40   | 301,40   | 319,33      | 294,97          | 500,17   |
-| 27-28  | 621,71        | 343,28  | 325,53   | 310,40   | 328,13      | 303,77          | 523,84   |
-| 28-29  | 654,71        | 353,77  | 334,66   | 319,39   | 336,91      | 312,55          | 547,57   |
-| 29-30  | 687,71        | 364,26  | 343,80   | 328,38   | 345,71      | 321,35          | 566,53   |
-| 30-31  | 720,71        | 374,75  | 343,80   | 336,64   | 348,43      | 324,07          | 572,33   |
-| 31-32  | 765,58        | 449,52  | 354,95   | 712,28   | 453,40      | 429,04          | 588,77   |
-| 32-33  | 810,44        | 462,86  | 366,10   | 729,71   | 466,22      | 441,86          | 605,20   |
-| 33-34  | 855,31        | 476,20  | 377,25   | 747,11   | 479,08      | 454,72          | 621,62   |
-| 34-35  | 900,18        | 489,38  | 388,41   | 764,53   | 491,76      | 467,40          | 638,06   |
-| 35-36  | 945,05        | 502,71  | 399,56   | 781,94   | 504,60      | 480,24          | 654,49   |
-| 36-37  | 989,92        | 515,91  | 410,71   | 799,37   | 517,30      | 492,94          | 670,93   |
-| 37-38  | 1.034,78      | 529,08  | 421,86   | 816,78   | 529,98      | 505,62          | 687,36   |
-| 38-39  | 1.079,65      | 542,42  | 433,01   | 834,19   | 542,82      | 518,46          | 703,80   |
-| 39-40  | 1.124,52      | 555,61  | 444,17   | 851,60   | 555,52      | 531,16          | 720,23   |
-| 40-41  | 1.169,39      | 568,95  | 455,32   | 869,03   | 568,36      | 544,00          | 736,67   |
-| 41-42  | 1.214,26      | 582,13  | 466,47   | 886,44   | 581,05      | 556,69          | 753,10   |
-| 42-43  | 1.259,12      | 595,47  | 477,62   | 903,86   | 593,88      | 569,52          | 769,52   |
-| 43-44  | 1.303,99      | 608,66  | 488,77   | 921,26   | 606,58      | 582,22          | 785,96   |
-| 44-45  | 1.348,86      | 621,99  | 499,93   | 938,69   | 619,42      | 595,06          | 802,39   |
-| 45-46  | 1.393,73      | 635,18  | 511,08   | 956,10   | 632,11      | 607,75          | 818,83   |
-| 46-47  | 1.438,60      | 648,51  | 522,23   | 973,52   | 644,95      | 620,59          | 835,26   |
-| 47-48  | 1.483,46      | 661,69  | 533,38   | 990,92   | 657,64      | 633,28          | 851,70   |
-| 48-49  | 1.528,33      | 675,03  | 544,53   | 1.008,35 | 670,48      | 646,12          | 868,13   |
-| 49-50  | 1.573,20      | 688,22  | 555,69   | 1.025,76 | 683,17      | 658,81          | 884,56   |
-| 50-51  | 1.618,07      | 701,56  | 566,84   | 1.043,18 | 696,01      | 671,65          | 901,00   |
-| 51-52  | 1.662,94      | 714,74  | 577,99   | 1.060,60 | 708,70      | 684,34          | 917,42   |
-| 52-53  | 1.707,80      | 728,08  | 589,14   | 1.078,01 | 721,54      | 697,18          | 933,86   |
-| 53-54  | 1.752,67      | 741,27  | 600,30   | 1.095,42 | 734,23      | 709,87          | 950,29   |
-| 54-55  | 1.797,54      | 754,59  | 611,45   | 1.112,84 | 747,07      | 722,71          | 966,73   |
-| 55-56  | 1.842,41      | 767,78  | 622,60   | 1.130,26 | 759,77      | 735,41          | 983,16   |
-| 56-57  | 1.887,28      | 781,12  | 633,75   | 1.147,68 | 772,60      | 748,24          | 999,60   |
-| 57-58  | 1.932,14      | 794,30  | 644,90   | 1.165,08 | 785,29      | 760,93          | 1.016,03 |
-| 58-59  | 1.977,01      | 807,64  | 656,06   | 1.182,50 | 798,12      | 773,76          | 1.032,46 |
-| 59-60  | 2.021,88      | 820,83  | 667,21   | 1.199,92 | 810,82      | 786,46          | 1.048,90 |
-| 60-61  | 2.066,75      | 834,17  | 678,36   | 1.217,34 | 823,67      | 799,31          | 1.065,32 |
-| 61-62  | 2.111,62      | 847,35  | 689,51   | 1.234,74 | 836,35      | 811,99          | 1.081,76 |
-| 62-63  | 2.156,48      | 860,69  | 700,66   | 1.252,16 | 849,19      | 824,83          | 1.098,19 |
-| 63-64  | 2.201,35      | 873,88  | 711,82   | 1.269,58 | 861,89      | 837,53          | 1.114,63 |
-| 64-65  | 2.246,22      | 887,20  | 722,97   | 1.287,00 | 874,72      | 850,36          | 1.131,06 |
-| 65-66  | 2.291,09      | 900,39  | 734,12   | 1.304,41 | 887,42      | 863,06          | 1.147,50 |
-| 66-67  | 2.335,96      | 913,73  | 745,27   | 1.321,82 | 900,25      | 875,89          | 1.163,93 |
-| 67-68  | 2.380,82      | 926,91  | 756,42   | 1.339,24 | 912,94      | 888,58          | 1.180,36 |
-| 68-69  | 2.425,69      | 940,25  | 767,58   | 1.356,66 | 925,78      | 901,42          | 1.196,80 |
-| 69-70  | 2.470,56      | 953,44  | 778,73   | 1.374,07 | 938,47      | 914,11          | 1.213,22 |
-| 70-71  | 2.515,43      | 966,78  | 789,88   | 1.391,50 | 951,32      | 926,96          | 1.229,66 |
-| 71-72  | 2.560,30      | 979,96  | 801,03   | 1.408,90 | 964,01      | 939,65          | 1.246,09 |
-| 72-73  | 2.605,16      | 993,29  | 812,18   | 1.426,32 | 976,84      | 952,48          | 1.262,53 |
-| 73-74  | 2.650,03      | 1006,49 | 823,34   | 1.443,73 | 989,54      | 965,18          | 1.278,96 |
-| 74-75  | 2.694,90      | 1019,81 | 834,49   | 1.461,16 | 1.002,37    | 978,01          | 1.295,40 |
-| 75-76  | 2.739,77      | 1033,00 | 845,64   | 1.478,56 | 1.015,07    | 990,71          | 1.311,83 |
-| 76-77  | 2.784,64      | 1046,34 | 856,79   | 1.495,98 | 1.027,91    | 1.003,55        | 1.328,26 |
-| 77-78  | 2.829,50      | 1059,52 | 867,94   | 1.513,39 | 1.040,59    | 1.016,23        | 1.344,70 |
-| 78-79  | 2.874,37      | 1072,86 | 879,10   | 1.530,82 | 1.053,43    | 1.029,07        | 1.361,12 |
-| 79-80  | 2.919,24      | 1086,05 | 890,25   | 1.548,23 | 1.066,13    | 1.041,77        | 1.377,56 |
-| 80-81  | 2.964,11      | 1099,39 | 901,40   | 1.565,64 | 1.078,97    | 1.054,61        | 1.393,99 |
-| 81-82  | 3.008,98      | 1112,56 | 912,55   | 1.583,05 | 1.091,65    | 1.067,29        | 1.410,43 |
-| 82-83  | 3.053,84      | 1125,76 | 923,70   | 1.600,48 | 1.104,36    | 1.080,00        | 1.426,86 |
-| 83-84  | 3.098,71      | 1139,09 | 934,86   | 1.617,89 | 1.117,19    | 1.092,83        | 1.443,30 |
-| 84-85  | 3.143,58      | 1152,42 | 946,01   | 1.635,31 | 1.130,03    | 1.105,67        | 1.459,73 |
-| 85-86  | 3.188,45      | 1165,61 | 957,16   | 1.652,71 | 1.142,72    | 1.118,36        | 1.476,16 |
-| 86-87  | 3.233,32      | 1178,95 | 968,31   | 1.670,14 | 1.155,56    | 1.131,20        | 1.492,60 |
-| 87-88  | 3.278,18      | 1192,13 | 979,46   | 1.687,55 | 1.168,25    | 1.143,89        | 1.509,02 |
-| 88-89  | 3.323,05      | 1205,47 | 990,62   | 1.704,97 | 1.181,08    | 1.156,72        | 1.525,46 |
-| 89-90  | 3.367,92      | 1218,66 | 1.001,77 | 1.722,37 | 1.193,77    | 1.169,41        | 1.541,89 |
-| 90-91  | 3.412,79      | 1232,00 | 1.012,92 | 1.739,80 | 1.206,62    | 1.182,26        | 1.558,33 |
-| 91-92  | 3.457,66      | 1245,17 | 1.024,07 | 1.757,21 | 1.219,31    | 1.194,95        | 1.574,76 |
-| 92-93  | 3.502,52      | 1258,36 | 1.035,23 | 1.774,63 | 1.232,00    | 1.207,64        | 1.591,20 |
-| 93-94  | 3.547,39      | 1271,70 | 1.046,38 | 1.792,04 | 1.244,84    | 1.220,48        | 1.607,63 |
-| 94-95  | 3.592,26      | 1285,03 | 1.057,53 | 1.809,46 | 1.257,67    | 1.233,31        | 1.624,06 |
-| 95-96  | 3.637,13      | 1298,22 | 1.068,68 | 1.826,87 | 1.270,38    | 1.246,02        | 1.640,50 |
-| 96-97  | 3.682,00      | 1311,41 | 1.079,83 | 1.844,29 | 1.283,06    | 1.258,70        | 1.656,92 |
-| 97-98  | 3.726,86      | 1324,74 | 1.090,99 | 1.861,70 | 1.295,89    | 1.271,53        | 1.673,36 |
-| 98-99  | 3.771,73      | 1337,93 | 1.102,14 | 1.879,13 | 1.308,60    | 1.284,24        | 1.689,79 |
-| 99-100 | 3.816,60      | 1351,27 | 1.113,29 | 1.896,53 | 1.321,43    | 1.297,07        | 1.706,23 |
-| 100+   | 3.861,47      | 1364,60 | 1.124,44 | 1.913,95 | 1.334,28    | 1.309,92        | 1.722,66 |
-
-Fiyatlara KDV dahildir.
-
-SON HÜKÜMLER
-
-3.1\. Taraflar Protokol’de aksi açıkça düzenlenmeyen hususlar bakımından Taraflar’ın Sözleşme tahtındaki yükümlülüklerinde herhangi bir değişiklik olmadığını, Sözleşme hükümlerinin yürürlükte olduğunu ve Taraflar arasında geçerli ve bağlayıcı olduğunu kabul, beyan ve taahhüt eder. 
-
-3.2. İşbu Protokol’ün 2.3\. maddesi derhal, kalan tüm maddeleri 18.11.2026 tarihinde kendiliğinden yürürlüğe girecektir.
 
 ![Public](images/image1.png)
 
